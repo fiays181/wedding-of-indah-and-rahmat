@@ -288,6 +288,35 @@
 
     // Pembukaan undangan: class "opened" pada body adalah satu-satunya penanda status.
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+const cover = document.getElementById('cover');
+const sambutan = document.getElementById('sambutan');
+const openInvite = document.getElementById('openInvite');
+
+openInvite.addEventListener('click', () => {
+    if (document.body.classList.contains('opened')) return;
+
+    // Mulai musik saat tombol ditekan
+    playMusic();
+
+    // Simpan posisi halaman sebelum membuka
+    document.body.classList.add('opened');
+
+    // Tunggu sampai tampilan undangan aktif
+    requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+            window.scrollTo({
+                top: sambutan.offsetTop,
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Hilangkan sampul setelah transisi
+    setTimeout(() => {
+        cover.hidden = true;
+    }, 1500);
+});
     const cover = document.getElementById('cover');
     const sambutan = document.getElementById('sambutan');
     document.getElementById('openInvite').addEventListener('click', () => {
