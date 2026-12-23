@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4e7ce">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://undangan-rahmat-indah.netlify.app/">
+  <link rel="icon" type="image/jpeg" href="assets/pratinjau-undangan.jpg">
+  <meta name="description" content="Undangan pernikahan Rahmat & Indah, 2 Januari 2027 di Gaum, Tasikmadu, Karanganyar.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rahmat & Indah — Undangan Pernikahan">
+  <meta property="og:description" content="Dengan memohon rahmat Allah SWT, kami mengundang Anda untuk hadir di hari bahagia kami, 2 Januari 2027.">
+  <meta property="og:url" content="https://undangan-rahmat-indah.netlify.app/">
+  <meta property="og:image" content="https://undangan-rahmat-indah.netlify.app/assets/pratinjau-undangan.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rahmat & Indah — Undangan Pernikahan">
+  <meta name="twitter:description" content="Undangan pernikahan Rahmat & Indah, Sabtu 2 Januari 2027.">
+  <meta name="twitter:image" content="https://undangan-rahmat-indah.netlify.app/assets/pratinjau-undangan.jpg">
+  <title>Rahmat & Indah — Undangan Pernikahan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/ilustrasi-pengantin.png">
+  <link rel="preload" as="audio" href="assets/musik-pilihan.mp3" type="audio/mpeg">
+  <style>
+    :root{--paper:#f7eedc;--paper2:#fffaf0;--ink:#493a27;--muted:#78684f;--gold:#a77c3f;--gold2:#d7b77c;--brown:#60452b;--line:#d9c49b;--shadow:0 16px 45px #634a291c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;z-index:-1;background-image:radial-gradient(#a98755 0.55px,transparent .55px);background-size:9px 9px}
+    a{color:inherit}.serif{font-family:"Cormorant Garamond",serif}.script{font-family:"Great Vibes",cursive}
+    .topbar{position:sticky;top:0;z-index:20;padding-top:env(safe-area-inset-top);background:#fff9edf2;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid #d9c49b88}
+    .nav{max-width:1100px;margin:auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:700;white-space:nowrap}.navlinks{display:flex;gap:17px;align-items:center;font-size:12px}.navlinks a{text-decoration:none;color:#5d4b34}.navlinks a:hover{color:var(--gold)}
+    .navlinks a{padding:10px 0}.music{min-height:40px;white-space:nowrap;border:1px solid var(--line);background:#fffaf0;color:var(--brown);border-radius:30px;padding:8px 12px;font:600 12px "DM Sans";cursor:pointer}
+    /* Status halaman: tanpa .opened hanya cover yang ada; dengan .opened isi undangan tampil dan dapat digulir. */
+    body:not(.opened){position:fixed;inset:0;width:100%;overflow:hidden;overscroll-behavior:none}
+    body:not(.opened) #site{display:none}
+    .cover{position:fixed;inset:0;z-index:50;padding:0;height:100vh;height:100svh;min-height:100%;overflow:hidden;background:radial-gradient(ellipse at 50% 32%,#fbf1dc 0,#f6e6cb 48%,#ecd3ad 100%);transition:opacity .9s ease .45s,visibility 0s linear 1.4s}
+    .cover[hidden]{display:none}
+    .cover-orn{position:absolute;width:min(51vw,37vh);width:min(51vw,37svh);height:auto;pointer-events:none;user-select:none;transition:transform 1.3s cubic-bezier(.6,0,.3,1)}
+    .cover-orn.tl{top:0;left:0}.cover-orn.tr{top:0;right:0}.cover-orn.bl{bottom:0;left:0}.cover-orn.br{bottom:0;right:0}
+    .cover-inner{position:relative;height:100vh;height:100svh;max-width:620px;margin:auto;padding:calc(env(safe-area-inset-top) + 2.6svh) 16px calc(env(safe-area-inset-bottom) + 2.4svh);display:flex;flex-direction:column;align-items:center;text-align:center;transition:opacity .6s ease,transform 1s ease}
+    .cover-title{flex:none;width:100%}
+    .cover-crest{display:block;height:min(48px,5.4svh);width:auto;margin:0 auto 1.1svh}
+    .cover-rule{display:block;width:min(62%,330px);height:auto;margin:.6svh auto 0}
+    .cover-of{font:600 clamp(12px,2.1svh,19px)/1.3 "Cormorant Garamond",serif;letter-spacing:.2em;text-transform:uppercase;color:#5a4a2f}
+    h1{font:400 min(11.4vw,8.2svh,76px)/1.12 "Great Vibes",cursive;color:#4d4426;margin:.6svh 0 .4svh;white-space:nowrap}
+    .date-line{display:flex;align-items:center;justify-content:center;gap:10px;font:600 clamp(13px,2.3svh,21px)/1.3 "Cormorant Garamond",serif;letter-spacing:.1em;color:#5a4a2f;font-variant-numeric:lining-nums}
+    .date-line:before,.date-line:after{content:"";width:clamp(18px,7vw,58px);height:1px;background:#8b6f43}
+    .cover-couple{position:relative;flex:1 1 0;min-height:0;width:100%;margin-top:1.4svh;display:flex;align-items:flex-end;justify-content:center}
+    .cover-couple .gunungan{position:absolute;left:50%;bottom:-6%;height:112%;width:auto;transform:translateX(-50%);opacity:.62}
+    .cover-couple .pasangan{position:relative;display:block;width:100%;height:100%;max-height:590px;object-fit:contain;object-position:50% 100%}
+    .cover-panel{position:relative;flex:none;width:min(100%,430px);margin-top:-12px;padding:clamp(8px,1.6svh,16px) 18px clamp(10px,1.8svh,18px);background:linear-gradient(180deg,#fdf5e3,#f7e8cc);border:1px solid #b98f50;border-radius:18px;outline:1px solid #cfae75;outline-offset:-6px;box-shadow:0 10px 30px #5c412438}
+    .guest{font-size:13px;line-height:1.45;color:#6b5a40;margin:0 0 clamp(6px,1.3svh,14px)}.guest strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;font:600 clamp(18px,2.7svh,23px)/1.2 "Cormorant Garamond",serif;color:#4d3a22}
+    .cover-note{font:italic 500 14px/1.3 "Cormorant Garamond",serif;margin:clamp(6px,1.2svh,12px) 0 0;color:#6b5a40}
+    .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:10px;line-height:1.5;color:#6b5a40}
+    body.opened .cover{opacity:0;visibility:hidden;pointer-events:none}
+    body.opened .cover-inner{opacity:0;transform:scale(1.05)}
+    body.opened .cover-orn.tl{transform:translate(-70%,-30%)}body.opened .cover-orn.tr{transform:translate(70%,-30%)}
+    body.opened .cover-orn.bl{transform:translate(-80%,15%)}body.opened .cover-orn.br{transform:translate(80%,15%)}
+    @media(max-height:599px) and (max-aspect-ratio:5/4){.cover-note,.cover-crest{display:none}}
+    @media(max-height:680px) and (min-aspect-ratio:5/4){
+      .cover-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:1fr auto auto 1fr;column-gap:24px;max-width:min(900px,86vw)}
+      .cover-couple{grid-column:1;grid-row:1/-1;height:100%;margin:0}.cover-title{grid-column:2;grid-row:2}.cover-panel{grid-column:2;grid-row:3;margin:2.5svh auto 0}
+      h1{font-size:min(6.4vw,15svh,76px)}
+    }
+    @media(max-height:360px) and (min-aspect-ratio:5/4){.cover-note,.cover-crest,.cover-title .eyebrow{display:none}}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #8b6536;background:linear-gradient(135deg,#76532e,#a77c3f);color:#fff8e9;padding:12px 21px;border-radius:30px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.04em;cursor:pointer;box-shadow:0 5px 15px #674b2928}
+    .btn.secondary{background:#fffaf0;color:var(--brown);box-shadow:none}.ornament{color:var(--gold);letter-spacing:.45em;margin:10px 0}
+    section{padding:68px 18px}.wrap{max-width:1000px;margin:auto}.section-head{text-align:center;margin-bottom:30px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:#8a6430}h2{font:500 clamp(34px,7vw,48px)/1.1 "Cormorant Garamond",serif;margin:7px 0 10px;color:#5b442a}.intro{max-width:620px;margin:0 auto;color:var(--muted);font-size:14px}
+    .countdown{background:#efe0c3;border-block:1px solid #d9c49b}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:590px;margin:25px auto 0}.timebox{padding:14px 5px;background:#fff9ed;border:1px solid var(--line);border-radius:10px;text-align:center;box-shadow:0 5px 18px #5b442a0d}.timebox strong{display:block;font:600 clamp(25px,6vw,36px) "Cormorant Garamond";color:#634a2c}.timebox span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+    .couple{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:20px}.person{height:100%;text-align:center;background:linear-gradient(180deg,#f1dfbd,#f8ecd4 70%);border:1px solid var(--line);border-radius:190px 190px 16px 16px;padding:34px 18px 26px;box-shadow:var(--shadow)}.portrait{height:330px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px;overflow:hidden}.portrait img{display:block;width:auto;max-width:100%;height:100%;object-fit:contain;object-position:50% 100%;background:transparent}.portrait .bride{height:96.2%}.person h3{font:600 31px/1.12 "Cormorant Garamond",serif;margin:3px 3px 8px;text-wrap:balance}.person p{font-size:14px;color:var(--muted);margin:3px}.amp{text-align:center;font:400 48px "Great Vibes";color:var(--gold)}
+    .story{background:#fff9ed;border-block:1px solid #e3d1ad}.storybox{max-width:720px;text-align:center;margin:auto;padding:28px;border:1px solid var(--line);background:#fffdf7}.storybox p{color:var(--muted);font-size:14px}
+    .event-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.event{background:#fff9ed;border:1px solid var(--line);padding:25px 20px;text-align:center;border-radius:14px;box-shadow:var(--shadow)}.event .symbol{font-size:24px;color:var(--gold)}.event h3{font:600 27px "Cormorant Garamond";margin:6px}.event p{margin:4px;color:var(--muted);font-size:13px}
+    .location{margin-top:18px;padding:24px;background:#efe0c3;border:1px solid var(--line);border-radius:14px;text-align:center}.location p{font-size:14px;color:var(--muted)}.action-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}.action-row .btn{font:600 12px "DM Sans",sans-serif}.action-row button{cursor:pointer}
+
+    .gift{background:#efe0c3;border-block:1px solid #d9c49b}.gift-card{max-width:520px;margin:auto;padding:28px 22px;text-align:center;background:#fffaf0;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.gift-mark{width:64px;height:64px;margin:0 auto 12px;display:grid;place-items:center;border-radius:18px;background:#e7f6f3;color:#087e72;font-weight:800;font-size:23px;letter-spacing:-.08em}.gift-number{font:600 clamp(25px,6vw,34px)/1.2 "DM Sans",sans-serif;letter-spacing:.04em;color:#493a27;margin:14px 0 5px;font-variant-numeric:tabular-nums}.gift-note{font-size:13px;color:var(--muted);margin:8px auto 18px}
+    .rsvp{background:#fff9ed;border-block:1px solid #e3d1ad}.form{max-width:540px;margin:auto;background:#fffdf7;border:1px solid var(--line);padding:24px;border-radius:14px;box-shadow:var(--shadow)}label{display:block;font-size:12px;font-weight:700;margin:12px 0 6px}input,select,textarea{width:100%;min-height:48px;padding:12px;border:1px solid #d8c6a5;border-radius:8px;background:#fffaf0;color:var(--ink);font:16px "DM Sans",sans-serif}textarea{min-height:90px;resize:vertical}.form .btn{width:100%;margin-top:16px}
+    .closing{text-align:center;padding:65px 18px 70px;background:linear-gradient(180deg,#f7eedc,#f0dfbf)}.closing img{display:block;width:min(86%,360px);height:auto;margin:0 auto 26px;background:transparent;object-fit:contain}.closing .script{font-size:clamp(40px,12vw,48px);line-height:1.3;color:#6c512f}.footer{text-align:center;background:#60452b;color:#f8e9ce;padding:18px;font-size:11px}
+    .float-top{position:fixed;right:calc(15px + env(safe-area-inset-right));bottom:calc(15px + env(safe-area-inset-bottom));z-index:10;width:44px;height:44px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;border-radius:50%;border:1px solid var(--gold2);background:#fff8e9;color:var(--brown);font-size:18px;cursor:pointer;box-shadow:var(--shadow)}
+    .float-top.show{opacity:1;visibility:visible}a:focus-visible,button:focus-visible{outline:2px solid #60452b;outline-offset:3px}#sambutan:focus{outline:none}.toast{width:max-content;max-width:calc(100vw - 32px);text-align:center;position:fixed;left:50%;bottom:70px;transform:translate(-50%,20px);background:#493a27;color:white;padding:10px 16px;border-radius:25px;font-size:12px;opacity:0;transition:.25s;pointer-events:none;z-index:30}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:680px){.action-row{flex-direction:column;align-items:stretch;max-width:320px;margin:14px auto 0}.action-row .btn{width:100%}html{scroll-padding-top:96px}.nav{flex-wrap:wrap;gap:0 12px;padding:6px 14px 0}.brand{font-size:22px}.navlinks{order:3;width:100%;justify-content:space-between;gap:4px;font-size:13px}.music{padding:7px 12px}.couple{grid-template-columns:minmax(0,1fr);gap:16px}.person{max-width:330px;width:100%;margin:auto;border-radius:165px 165px 14px 14px}.portrait{height:300px}.amp{line-height:.8}.event-grid{grid-template-columns:1fr}.timer{gap:7px}.timebox{padding:11px 3px}.timebox span{font-size:10px;letter-spacing:.06em}section{padding:54px 15px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+  <noscript><style>body:not(.opened){position:static;overflow:visible}body:not(.opened) #site{display:block}.cover{display:none}</style></noscript>
+</head>
+<body>
+  <section class="cover" id="cover" aria-label="Sampul undangan">
+    <img class="cover-orn tl" src="assets/ornamen-atas-kiri.webp" width="512" height="700" alt="">
+    <img class="cover-orn tr" src="assets/ornamen-atas-kanan.webp" width="512" height="700" alt="">
+    <img class="cover-orn bl" src="assets/ornamen-bawah-kiri.webp" width="512" height="1136" alt="">
+    <img class="cover-orn br" src="assets/ornamen-bawah-kanan.webp" width="512" height="1136" alt="">
+    <div class="cover-inner">
+      <div class="cover-title">
+        <img class="cover-crest" src="assets/ornamen-mahkota.webp" width="204" height="96" alt="">
+        <div class="cover-of">The Wedding Of</div>
+        <img class="cover-rule" src="assets/ornamen-garis.webp" width="540" height="42" alt="">
+        <h1>Rahmat &amp; Indah</h1>
+        <div class="date-line">02 JANUARI 2027</div>
+      </div>
+      <div class="cover-couple">
+        <img class="gunungan" src="assets/gunungan.webp" width="600" height="900" alt="">
+        <img class="pasangan" src="assets/ilustrasi-pengantin.png" width="595" height="626" alt="Ilustrasi Rahmat berjas abu-abu dan Indah bergaun abu-abu dengan hijab" fetchpriority="high">
+      </div>
+      <div class="cover-panel">
+        <p class="guest">Kepada Yth. Bapak/Ibu/Saudara/i<strong id="guestName">Tamu Undangan</strong></p>
+        <button class="btn" type="button" id="openInvite">✧ BUKA UNDANGAN ✧</button>
+        <p class="cover-note">Merupakan suatu kehormatan bagi kami<br>apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="site">
+  <header class="topbar">
+    <nav class="nav" aria-label="Navigasi utama">
+      <div class="brand">R <span style="color:#a77c3f">&</span> I</div>
+      <div class="navlinks">
+        <a href="#home">Beranda</a><a href="#mempelai">Mempelai</a><a href="#cerita">Kisah</a><a href="#acara">Acara</a><a href="#hadiah">Hadiah</a><a href="#rsvp">RSVP</a>
+      </div>
+      <button class="music" id="musicBtn" type="button" aria-pressed="false" aria-label="Putar musik latar">♫ Musik: mati</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section id="sambutan" tabindex="-1">
+      <div class="wrap section-head">
+        <div class="eyebrow" style="margin-bottom:14px">Dengan memohon rahmat dan ridha Allah SWT</div>
+        <div class="kicker">Assalamu’alaikum warahmatullahi wabarakatuh</div>
+        <h2>Dengan penuh rasa syukur</h2>
+        <p class="intro">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami. Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+        <div class="ornament">❧ ❦ ❧</div>
+      </div>
+    </section>
+
+    <section class="countdown" aria-label="Hitung mundur pernikahan">
+      <div class="wrap section-head">
+        <div class="kicker">Menuju hari bahagia</div><h2>Hitung Mundur</h2>
+        <div class="timer">
+          <div class="timebox"><strong id="days">--</strong><span>Hari</span></div>
+          <div class="timebox"><strong id="hours">--</strong><span>Jam</span></div>
+          <div class="timebox"><strong id="minutes">--</strong><span>Menit</span></div>
+          <div class="timebox"><strong id="seconds">--</strong><span>Detik</span></div>
+        </div>
+        <p id="countdownNote" class="intro" style="margin-top:15px">Sabtu, 2 Januari 2027</p>
+      </div>
+    </section>
+
+    <section id="mempelai">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Kedua mempelai</div><h2>Yang Berbahagia</h2><p class="intro">Dengan segala kerendahan hati, kami memperkenalkan kedua mempelai.</p></div>
+        <div class="couple">
+          <article class="person">
+            <div class="portrait"><img class="bride" src="assets/pengantin-wanita.png" width="339" height="602" alt="Ilustrasi pengantin wanita bergaun abu-abu dan berhijab" loading="lazy"></div>
+            <h3>Indah Luthfiana Nur Hidayati</h3><p>Putri dari Bapak Suwardi<br>dan Ibu Waljiyah</p>
+          </article>
+          <div class="amp">&</div>
+          <article class="person">
+            <div class="portrait"><img src="assets/pengantin-pria.png" width="318" height="626" alt="Ilustrasi pengantin pria berjas abu-abu" loading="lazy"></div>
+            <h3>Rahmat Hidayat</h3><p>Putra dari Bapak Juandi<br>dan Ibu Samiah</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="cerita">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Perjalanan kami</div><h2>Kisah Cinta</h2><p class="intro">Perjalanan yang Allah takdirkan.</p></div>
+        <div class="storybox">
+          <div class="ornament">❦</div>
+          <p>Atas izin Allah, kami dipertemukan dalam niat baik, untuk saling mengenal.</p>
+          <p>Semua berawal dari pesan iseng yang nggak sengaja kekirim, eh entah kenapa malah dibalas 😅😅</p>
+          <p>Dari situ, 6 Februari 2026, perjalanan kami dimulai.</p>
+          <p>Jujur, perjalanannya nggak mudah. Bismillah, kami jalanin LDR Tasikmadu, Karanganyar - Dieng, Banjarnegara. Jauh, kangen, beda kota, beda kesibukan. Tapi Alhamdulillah lagi, masih sama-sama Jawa Tengah, jadi masih bisa diperjuangin. Allah mudahkan, karena di setiap perjalanan kami selalu saling menguatkan, saling mengusahakan, dan nggak pernah lupa selipin doa-doa.</p>
+          <p>Setelah ngerasa nyaman dan ternyata banyak banget kecocokan di antara kami, kami pun mutusin buat minta restu ke orang tua. Dan Alhamdulillah, dari restu orang tua, kami lanjut lagi...</p>
+          <p>Tepat 30 April 2026, Mas datang bawa keluarga dan orang tua untuk "tembungan".</p>
+          <p>Dan tepat pada waktunya nanti, 2 Januari 2027, kami mutusin untuk lanjut ke ibadah terlama dan terpanjang, yaitu menikah.</p>
+          <p>Perjalanan yang singkat, nggak disangka-sangka, penuh lika-liku dan perjuangan. Dari LDR yang jauh, akhirnya happy ending. Alhamdulillah, Allah mudahkan sampai di titik ini 🥹🥰❤️</p>
+          <div class="ornament">❧ ✦ ❧</div>
+          <p class="story-quote"><em>"Dari chat iseng, LDR beda kota, akhirnya jadi satu atap."</em></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="acara">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Catat tanggalnya</div><h2>Detail Acara</h2><p class="intro">Kami mengharapkan kehadiran serta doa restu Bapak/Ibu/Saudara/i.</p></div>
+        <div class="event-grid">
+          <article class="event"><div class="symbol">۞</div><h3>Akad Nikah</h3><p><strong>Sabtu, 2 Januari 2027</strong></p><p>07.00 WIB</p></article>
+          <article class="event"><div class="symbol">❀</div><h3>Resepsi</h3><p><strong>Sabtu, 2 Januari 2027</strong></p><p>10.00 WIB</p></article>
+        </div>
+        <div class="location">
+          <div class="kicker">Lokasi Acara</div><h3 class="serif" style="font-size:27px;margin:5px">Pondok RT 02/04, Gaum</h3>
+          <p>Pondok RT 02/04, Gaum, Tasikmadu, Karanganyar</p>
+          <a class="btn secondary" target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/dVpjCW8i3DMXgrvv8">⌖ Buka Google Maps</a>
+          <div class="action-row" aria-label="Aksi undangan">
+            <button class="btn secondary" type="button" id="calendarBtn">▦ Tambahkan ke Kalender</button>
+            <button class="btn secondary" type="button" id="shareBtn">↗ Bagikan Undangan</button>
+          </div>
+          <p style="font-size:11px;margin-top:12px">Jika tautan peta belum menunjukkan titik yang tepat, silakan hubungi keluarga mempelai untuk petunjuk lokasi.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="gift" id="hadiah">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Tanda kasih</div><h2>Hadiah Digital</h2><p class="intro">Doa restu dan kehadiran Anda merupakan hadiah terindah bagi kami. Apabila ingin berbagi tanda kasih, dapat melalui DANA berikut.</p></div>
+        <div class="gift-card">
+          <div class="gift-mark" aria-label="DANA">DANA</div>
+          <div class="kicker">Dompet digital DANA</div>
+          <div class="gift-number" id="danaNumber">0822 4122 7648</div>
+          <p class="gift-note">Nomor DANA: 082241227648</p>
+          <button class="btn" type="button" id="copyDanaBtn">▣ Salin Nomor DANA</button>
+          <p class="gift-note" style="margin-bottom:0">Terima kasih atas perhatian dan doa baik Anda.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp" id="rsvp">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Konfirmasi kehadiran</div><h2>RSVP & Ucapan</h2><p class="intro">Mohon bantu kami mengetahui konfirmasi kehadiran Anda.</p></div>
+        <form class="form" id="rsvpForm">
+          <label for="name">Nama</label><input id="name" name="name" autocomplete="name" placeholder="Nama Anda" required maxlength="70">
+          <label for="attendance">Konfirmasi Kehadiran</label>
+          <select id="attendance" name="attendance" required><option value="">Pilih konfirmasi</option><option value="Insyaallah hadir">Insyaallah hadir</option><option value="Mohon maaf, belum bisa hadir">Mohon maaf, belum bisa hadir</option></select>
+          <label for="message">Ucapan dan doa (opsional)</label><textarea id="message" name="message" maxlength="500" placeholder="Tuliskan doa terbaik Anda..."></textarea>
+          <button class="btn" type="submit">KIRIM KONFIRMASI VIA WHATSAPP</button>
+          <p style="font-size:11px;color:#78684f;text-align:center;margin:10px 0 0">Pesan konfirmasi akan disiapkan untuk dikirim melalui WhatsApp Anda.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap">
+        <img src="assets/ilustrasi-pengantin.png" width="595" height="626" alt="Ilustrasi Rahmat dan Indah" loading="lazy">
+        <div class="kicker">Merupakan kebahagiaan bagi kami</div>
+        <h2>Terima Kasih</h2>
+        <p class="intro">Atas kehadiran, doa, dan restu yang diberikan, kami mengucapkan terima kasih.</p>
+        <div class="script">Rahmat & Indah</div>
+        <p style="font-size:12px;color:#78684f">Wassalamu’alaikum warahmatullahi wabarakatuh</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">Rahmat & Indah · 02 Januari 2027<br>Dengan cinta dan doa</footer>
+  <button class="float-top" type="button" id="toTop" aria-label="Kembali ke atas">↑</button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="bgMusic" src="assets/musik-pilihan.mp3" preload="auto" loop></audio>
+
+  <script>
+    const toast = msg => { const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove('show'),2600); };
+
+    // Musik latar: hanya diputar setelah tamu menekan tombol.
+    const MUSIC_VOLUME = 0.22;
+    const bgMusic = document.getElementById('bgMusic');
+    const musicBtn = document.getElementById('musicBtn');
+    let audioCtx = null;
+    bgMusic.volume = MUSIC_VOLUME;
+    function playMusic(){
+      // iPhone/iPad mengabaikan audio.volume (nilainya kembali ke 1), jadi volumenya diatur lewat Web Audio.
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!audioCtx && bgMusic.volume > 0.9 && Ctx) {
+        try {
+          const ctx = new Ctx();
+          const gain = ctx.createGain();
+          gain.gain.value = MUSIC_VOLUME;
+          ctx.createMediaElementSource(bgMusic).connect(gain);
+          gain.connect(ctx.destination);
+          audioCtx = ctx;
+        } catch (err) { /* musik tetap diputar dengan volume perangkat */ }
+      }
+      if (audioCtx && audioCtx.state !== 'running') audioCtx.resume().catch(() => {});
+      return bgMusic.play().then(() => { syncMusicButton(); }).catch(() => { syncMusicButton(); toast('Musik belum dapat diputar. Tekan tombol Musik untuk mencoba lagi.'); });
+    }
+    // Tombol mengikuti keadaan audio yang sebenarnya, termasuk bila dijeda oleh sistem.
+    function syncMusicButton(){
+      const on = !bgMusic.paused;
+      musicBtn.textContent = on ? '♫ Musik: nyala' : '♫ Musik: mati';
+      musicBtn.setAttribute('aria-pressed', String(on));
+      musicBtn.setAttribute('aria-label', on ? 'Jeda musik latar' : 'Putar musik latar');
+    }
+    bgMusic.addEventListener('play', syncMusicButton);
+    bgMusic.addEventListener('pause', syncMusicButton);
+    musicBtn.addEventListener('click', () => { if (bgMusic.paused) playMusic(); else bgMusic.pause(); });
+
+    // Pembukaan undangan: class "opened" pada body adalah satu-satunya penanda status.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    const cover = document.getElementById('cover');
+    const sambutan = document.getElementById('sambutan');
+    document.getElementById('openInvite').addEventListener('click', () => {
+      if (document.body.classList.contains('opened')) return;
+      playMusic(); // harus dipanggil langsung di dalam ketukan agar diizinkan browser
+      document.body.classList.add('opened');
+      sambutan.scrollIntoView({behavior:'instant', block:'start'});
+      sambutan.focus({preventScroll:true});
+      setTimeout(() => { cover.hidden = true; }, 1500);
+    });
+
+    const toTop = document.getElementById('toTop');
+    toTop.addEventListener('click', () => window.scrollTo({top:0}));
+    window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 500), {passive:true});
+
+    // Tambahkan acara ke kalender perangkat (format iCalendar standar).
+    document.getElementById('calendarBtn').addEventListener('click', () => {
+      const ics = [
+        'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Rahmat dan Indah//Undangan Pernikahan//ID',
+        'CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',
+        'UID:rahmat-indah-20270102@undangan','DTSTAMP:20261223T000000Z',
+        'DTSTART;TZID=Asia/Jakarta:20270102T070000','DTEND;TZID=Asia/Jakarta:20270102T110000',
+        'SUMMARY:Akad dan Resepsi Pernikahan Rahmat & Indah',
+        'LOCATION:Pondok RT 02/04, Gaum, Tasikmadu, Karanganyar',
+        'DESCRIPTION:Akad nikah pukul 07.00 WIB dan resepsi pukul 10.00 WIB.',
+        'END:VEVENT','END:VCALENDAR'
+      ].join('\r\n');
+      const blob = new Blob([ics], {type:'text/calendar;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href=url; a.download='Rahmat-Indah-2-Januari-2027.ics';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),1500);
+      toast('File kalender berhasil disiapkan.');
+    });
+
+    // Bagikan tautan undangan; gunakan salin tautan jika Web Share tidak tersedia.
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareData = {title:'Undangan Pernikahan Rahmat & Indah', text:'Kami mengundang Anda untuk hadir pada 2 Januari 2027.', url:location.href};
+      if (navigator.share) {
+        try { await navigator.share(shareData); } catch (err) { if (err.name !== 'AbortError') toast('Belum dapat membagikan tautan.'); }
+      } else {
+        try { await navigator.clipboard.writeText(location.href); toast('Tautan undangan berhasil disalin.'); }
+        catch (err) { toast('Salin tautan dari bilah alamat browser.'); }
+      }
+    });
+
+
+    // Salin nomor DANA ke clipboard.
+    document.getElementById('copyDanaBtn').addEventListener('click', async () => {
+      const number = '082241227648';
+      try {
+        await navigator.clipboard.writeText(number);
+        toast('Nomor DANA berhasil disalin.');
+      } catch (err) {
+        const field = document.createElement('textarea'); field.value = number; field.setAttribute('readonly',''); field.style.position='fixed'; field.style.opacity='0'; document.body.appendChild(field); field.select();
+        try { document.execCommand('copy'); toast('Nomor DANA berhasil disalin.'); } catch (_) { toast('Nomor DANA: '+number); }
+        field.remove();
+      }
+    });
+
+    // Nama tamu dapat diisi melalui tautan: ?to=Nama%20Tamu
+    const params = new URLSearchParams(location.search);
+    const recipient = params.get('to');
+    if (recipient) {
+      const safeName = recipient.trim().slice(0,70);
+      document.getElementById('guestName').textContent = safeName || 'Tamu Undangan';
+      document.getElementById('name').value = safeName;
+    }
+    const weddingDate = new Date('2027-01-02T07:00:00+07:00').getTime();
+    const pad = n => String(n).padStart(2,'0');
+    function updateCountdown(){
+      let diff = weddingDate - Date.now();
+      if(diff <= 0){ ['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='00'); document.getElementById('countdownNote').textContent='Hari bahagia kami telah tiba. Terima kasih atas doa Anda.'; return; }
+      const d=Math.floor(diff/86400000); diff%=86400000;
+      const h=Math.floor(diff/3600000); diff%=3600000;
+      const m=Math.floor(diff/60000); const s=Math.floor((diff%60000)/1000);
+      document.getElementById('days').textContent=d;
+      document.getElementById('hours').textContent=pad(h);
+      document.getElementById('minutes').textContent=pad(m);
+      document.getElementById('seconds').textContent=pad(s);
+    }
+    updateCountdown(); setInterval(updateCountdown,1000);
+    document.getElementById('rsvpForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const attendance=document.getElementById('attendance').value;
+      const message=document.getElementById('message').value.trim();
+      if(!name || !attendance){ toast('Mohon isi nama dan konfirmasi kehadiran.'); return; }
+      const body=[
+        'Assalamu’alaikum warahmatullahi wabarakatuh.',
+        '',
+        'Konfirmasi kehadiran pernikahan Rahmat & Indah',
+        'Sabtu, 2 Januari 2027',
+        '',
+        `Nama: ${name}`,
+        `Kehadiran: ${attendance}`,
+        ...(message ? [`Ucapan dan doa: ${message}`] : [])
+      ].join('\n');
+      const url='https://wa.me/6282241227648?text='+encodeURIComponent(body);
+      // Sebagian browser di dalam aplikasi memblokir tab baru; bila begitu, buka di tab yang sama.
+      const tab=window.open(url,'_blank');
+      if(tab) tab.opener=null; else location.href=url;
+    });
+  </script>
+</body>
+</html>

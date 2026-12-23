@@ -1,0 +1,3 @@
+Pembaruan: profil mempelai wanita ditampilkan lebih dahulu, kisah cinta diperbarui sesuai naskah pemilik, musik menggunakan Albi Ya Albi.mp3, dan seluruh tautan Google Maps diarahkan ke https://maps.app.goo.gl/dVpjCW8i3DMXgrvv8.
+
+Deploy: unggah isi folder ini ke Netlify. Pastikan index.html berada di root folder yang diunggah.
