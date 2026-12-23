@@ -293,9 +293,17 @@
     document.getElementById('openInvite').addEventListener('click', () => {
       if (document.body.classList.contains('opened')) return;
       playMusic(); // harus dipanggil langsung di dalam ketukan agar diizinkan browser
-      document.body.classList.add('opened');
-      sambutan.scrollIntoView({behavior:'instant', block:'start'});
-      sambutan.focus({preventScroll:true});
+document.body.classList.add('opened');
+
+// Gulir otomatis dan halus menuju sambutan
+requestAnimationFrame(() => {
+    sambutan.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+    });
+});
+
+sambutan.focus({preventScroll:true});
       setTimeout(() => { cover.hidden = true; }, 1500);
     });
 
