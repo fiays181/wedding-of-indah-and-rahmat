@@ -293,17 +293,17 @@
     document.getElementById('openInvite').addEventListener('click', () => {
       if (document.body.classList.contains('opened')) return;
       playMusic(); // harus dipanggil langsung di dalam ketukan agar diizinkan browser
-document.body.classList.add('opened');
+    document.body.classList.add('opened');
 
-// Gulir otomatis dan halus menuju sambutan
-requestAnimationFrame(() => {
-    sambutan.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-    });
-});
+    // Gulir otomatis dan halus menuju sambutan
+    requestAnimationFrame(() => {
+        sambutan.scrollIntoView({
+           behavior: 'smooth',
+           block: 'start'
+        });
+     });
 
-sambutan.focus({preventScroll:true});
+    sambutan.focus({preventScroll:true});
       setTimeout(() => { cover.hidden = true; }, 1500);
     });
 
