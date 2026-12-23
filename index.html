@@ -291,6 +291,33 @@
     const cover = document.getElementById('cover');
     const sambutan = document.getElementById('sambutan');
     document.getElementById('openInvite').addEventListener('click', () => {
+    if (document.body.classList.contains('opened')) return;
+
+    // Tampilkan isi undangan
+    document.body.classList.add('opened');
+
+    // Mulai musik
+    playMusic();
+
+    // Gulir otomatis setelah halaman terbuka
+    setTimeout(() => {
+        const header = document.querySelector('.topbar');
+        const posisi =
+            sambutan.getBoundingClientRect().top +
+            window.scrollY -
+            (header ? header.offsetHeight : 0);
+
+        window.scrollTo({
+            top: posisi,
+            behavior: 'smooth'
+        });
+    }, 500);
+
+    // Hilangkan sampul
+    setTimeout(() => {
+        cover.hidden = true;
+    }, 1500);
+});
       if (document.body.classList.contains('opened')) return;
       playMusic(); // harus dipanggil langsung di dalam ketukan agar diizinkan browser
     document.body.classList.add('opened');
